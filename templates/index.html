@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Analysis</title>
+</head>
+<body>
+    <h1>Movie Review Sentiment Analyzer</h1>
+
+    <form method="POST">
+        <label for="review">Enter a movie review:</label><br><br>
+        <textarea name="review" rows="5" cols="60" required></textarea><br><br>
+        <input type="submit" value="Predict">
+    </form>
+
+    {% if prediction %}
+        <h2>Prediction:</h2>
+        <p><strong>{{ prediction }}</strong></p>
+    {% endif %}
+
+    <hr>
+
+    <h2>Review Counts</h2>
+    <p>Positive Reviews: {{ positive_count }}</p>
+    <p>Negative Reviews: {{ negative_count }}</p>
+</body>
+</html>
